@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <h2>About Me</h2>
+            <p>大学では社会科学や情報技術を学んでいます。論理的な思考や、データベース・ネットワークの仕組みに興味があります。趣味は可愛いものを集めることです！</p>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Works & Photos</h2>
+
+            <div class="filter-buttons">
+                <button class="btn active" data-target="all">すべて</button>
+                <button class="btn" data-target="scenery">風景</button>
+                <button class="btn" data-target="food">食べ物</button>
+            </div>
+
+            <div class="gallery-container">
+                <div class="gallery-item" data-category="scenery">
+                    <img src="images/海.jpg" alt="美しい海">
+                    <!-- 写真入れないと！ -->
+                    <p>美しい海
+                    </p>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="images/カレー.jpg" alt="食べ物１">
+                    <p>美味しいカレー</p>
+                    <!-- ここも写真！ -->
+                </div>
+                <div class="gallery-item" data-category="scenery">
+                    <img src="images/雪山.jpg" alt="風景１">
+                    <!-- 写真！！ -->
+                    <p>お気に入りの景色</p>
+                </div>
+                <div class="gallery-item" data-category="food">
+                    <img src="images/ラーメン.jpg" alt="食べ物２">
+                    <!-- 写真！！！！ -->
+                    <p>好きなラーメン</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <h2>Contact</h2>  <!-- 本当にメールが送れているのか？if/else等で何かしら入力できたを反映させたい -->
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="email">メールアドレス：</label>
+                    <input type="text" id="email" placeholder="example@gmail.com">
+                    <p id="error-messeage" class="error-text"></p>
+                </div>
+                <button type="submit" class="submit-btn">送信する</button>
+            </form>
+
+            <p id="emailValue"></p>
+
+    
+        </section>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
